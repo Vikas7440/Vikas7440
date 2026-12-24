@@ -4,7 +4,7 @@
 <table align="center" border: none;> 
     <tr border: none;>
         <td style="width: 50%;" border: none;>
-        I am Sr fullStack developer & Tech Lead
+        FullStack developer & Tech Lead
 <br><br>
 - 🌱 I’m currently learning Microservices<br>
 - 💬 Ask me about: anything, I am happy to help<br>
