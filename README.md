@@ -8,7 +8,7 @@
 <br><br>
 - 🌱 I’m currently learning Microservices<br>
 - 💬 Ask me about: anything, I am happy to help<br>
--  📫 Reach me @: <a href="mailTo:vikasm7440@gmail.com" target="blank">vikasmandal8055@gmail.com</a><br>
+-  📫 Reach me @: <a href="mailTo:vikasm7440@gmail.com" target="blank">vikasm7440@gmail.com</a><br>
 - 	<img src="https://komarev.com/ghpvc/?username=iscpatricio92&label=Profile%20views&color=brightgreen&style=plastic" alt="patricio's profile views" /> 
 	<a href="https://github.com/iscpatricio92?tab=followers"><img src="https://img.shields.io/github/followers/iscpatricio92?label=Followers&style=social" alt="GitHub Badge" /></a>        </td>
       <td style="width: 50%;" border: none;>
@@ -124,7 +124,7 @@
 <p align="left">
   
 <a href="https://www.linkedin.com/in/vikasmandal06/" target="blank"><img align="center" src="https://www.svgrepo.com/show/448234/linkedin.svg" alt="iscpatricio92" height="30" width="40" /></a>
-<a href="mailTo:vikasmandal8055@gmail.com" target="blank"> <img align="center" src="https://www.svgrepo.com/show/349378/gmail.svg" alt="iscpatricio" height="30" width="40" /></a>
+<a href="mailTo:vikasm7440@gmail.com" target="blank"> <img align="center" src="https://www.svgrepo.com/show/349378/gmail.svg" alt="iscpatricio" height="30" width="40" /></a>
 <a href="https://github.com/Vikas7440" target="blank"> <img align="center" alt="https://github.com/iscpatricio92" src="https://www.svgrepo.com/show/512317/github-142.svg" height="30" width="40" /></a>
 </p>
 <br>
